@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Roles Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    #roleList a {
+      display: block;
+      margin: 5px 0;
+      color: blue;
+      text-decoration: none;
+    }
+
+    #roleList a:hover {
+      text-decoration: underline;
+    }
+
+    #roleDetail {
+      margin-top: 30px;
+      border: 1px solid #ccc;
+      padding: 20px;
+      display: none;
+    }
+
+    #roleDetail h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Roles</h1>
+  <div id="roleList"></div>
+
+  <div id="treeRoot"></div>
+
+  <script src="main.js" type="module"></script>
+</body>
+
+</html>
